@@ -8,7 +8,7 @@ Once the server is started, type in `localhost:4000` to access the server. The a
 On the top of the navigation bar, there are three options:
 * Event: display the statistics of an event.
 * Player: look up a player's tournament history.
-* Admin: access the backend of the app. This is where the create, update, and delete functionalities are located. The guide for this option (and the backend) can be found here.
+* [Admin](https://github.com/duechayapolgmit/DataRepProject2022/wiki/Admin:-Backend-page): access the backend of the app. This is where the create, update, and delete functionalities are located. The guide for this option (and the backend) can be found [here](https://github.com/duechayapolgmit/DataRepProject2022/wiki/Admin:-Backend-page).
 
 # Event Page
 Once clicked on the "Event" tab, the user would have to select an event that the user wants to see. There are currently two options: MCC 26 and MCC 28. To view an event's statistics, click on one of the options:
