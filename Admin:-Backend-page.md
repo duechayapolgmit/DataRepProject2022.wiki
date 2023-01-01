@@ -1,4 +1,5 @@
-#Navigation
+# Navigation
+
 Once clicked on the admin, the user would be given an option to login to the backend, with a username and password:
 ![image](https://user-images.githubusercontent.com/80680751/210176339-13e8ddcd-ab65-4a7a-9010-eaa6ef6277e9.png)
 
