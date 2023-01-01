@@ -13,6 +13,8 @@ In total, there are 3 databases created for this project:
 * MCC 26
 * MCC 28
 * Player Data
+
 The app also requests 2 external APIs as well:
+
 * Mojang API (to request a UUID from a player name)
 * Crafatar API (to display the image of a player via the UUID)
